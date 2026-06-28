@@ -1,0 +1,962 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_license_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-28 08:31+0000\n"
+"PO-Revision-Date: 2026-06-28 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_account_bank_statement_line__license_code_count
+#: model:ir.model.fields,field_description:product_license_management.field_account_move__license_code_count
+#: model:ir.model.fields,field_description:product_license_management.field_res_partner__license_code_count
+#: model:ir.model.fields,field_description:product_license_management.field_res_users__license_code_count
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order__license_code_count
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order_line__license_code_count
+msgid "# License Codes"
+msgstr "Anz. Lizenzcodes"
+
+#. module: product_license_management
+#: model:ir.model.constraint,message:product_license_management.constraint_license_code_scheme_name_company_uniq
+msgid "A license code scheme with this name already exists for this company."
+msgstr ""
+"Ein Lizenzcode-Schema mit diesem Namen existiert bereits fuer dieses "
+"Unternehmen."
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Activate"
+msgstr "Aktivieren"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activation_date
+msgid "Activation Date"
+msgstr "Aktivierungsdatum"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__active
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__active
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__active
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_search
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Active"
+msgstr "Aktiv"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "Active license codes cannot be cancelled directly. Revoke them first."
+msgstr ""
+"Aktive Lizenzcodes koennen nicht direkt storniert werden. Bitte zuerst "
+"widerrufen."
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_ids
+msgid "Activities"
+msgstr "Aktivitaeten"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Ausnahme-Dekoration Aktivitaet"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_state
+msgid "Activity State"
+msgstr "Aktivitaetsstatus"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Aktivitaetstyp-Symbol"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_search
+msgid "Archived"
+msgstr "Archiviert"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__assigned
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Assigned"
+msgstr "Zugeordnet"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_attachment_count
+msgid "Attachment Count"
+msgstr "Anzahl Anhaenge"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_auto_activate
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_auto_activate
+msgid "Auto-Activate License"
+msgstr "Lizenz automatisch aktivieren"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid ""
+"Available placeholders in the template:\n"
+"                                <code>{PREFIX}</code>, <code>{YEAR}</code>, <code>{MONTH}</code>,\n"
+"                                <code>{DAY}</code>, <code>{SEQ}</code>, <code>{RAND}</code>,\n"
+"                                <code>{PRODUCT}</code>, <code>{COMPANY}</code>"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code_scheme__template
+msgid ""
+"Available placeholders: {PREFIX}, {YEAR}, {MONTH}, {DAY}, {SEQ}, {RAND}, "
+"{PRODUCT}, {COMPANY}"
+msgstr ""
+"Verfuegbare Platzhalter: {PREFIX}, {YEAR}, {MONTH}, {DAY}, {SEQ}, {RAND}, "
+"{PRODUCT}, {COMPANY}"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Cancel"
+msgstr "Stornieren"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__cancelled
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Cancelled"
+msgstr "Storniert"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid "Code Structure"
+msgstr "Code-Aufbau"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__template
+msgid "Code Template"
+msgstr "Code-Vorlage"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__commercial_partner_id
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Commercial Partner"
+msgstr "Handelspartner"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__company_id
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__company_id
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_search
+msgid "Company"
+msgstr "Unternehmen"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: product_license_management
+#: model_terms:ir.actions.act_window,help:product_license_management.action_license_code_scheme
+msgid "Create your first License Code Scheme"
+msgstr "Erstes Lizenzcode-Schema erstellen"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__create_uid
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__create_date
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__currency_id
+msgid "Currency"
+msgstr "Waehrung"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__partner_id
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Customer"
+msgstr "Kunde"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Dates"
+msgstr "Datumsangaben"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_duration_unit__days
+msgid "Days"
+msgstr "Tage"
+
+#. module: product_license_management
+#: model:license.code.scheme,name:product_license_management.license_code_scheme_default
+msgid "Default License Scheme"
+msgstr "Standard-Lizenzschema"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_account_move__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_res_partner__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order__display_name
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__draft
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Draft"
+msgstr "Entwurf"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_duration_value
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_duration_value
+msgid "Duration"
+msgstr "Dauer"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_duration_unit
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_duration_unit
+msgid "Duration Unit"
+msgstr "Laufzeiteinheit"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid ""
+"Example: <code>{PREFIX}-{YEAR}-{SEQ}</code> produces "
+"<code>LIC-2024-000001</code>"
+msgstr ""
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_kanban
+msgid "Exp:"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__expiration_date
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Expiration Date"
+msgstr "Ablaufdatum"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_expiration_type
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_expiration_type
+msgid "Expiration Type"
+msgstr "Ablauftyp"
+
+#. module: product_license_management
+#: model:ir.actions.server,name:product_license_management.ir_cron_expire_license_codes_ir_actions_server
+msgid "Expire License Codes"
+msgstr "Lizenzcodes ablaufen lassen"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__expired
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Expired"
+msgstr "Abgelaufen"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Expiring Soon"
+msgstr "Bald ablaufend"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code_scheme.py:0
+msgid ""
+"Failed to generate a unique license code after 10 attempts using scheme "
+"\"%s\". Please check your scheme configuration."
+msgstr ""
+"Nach 10 Versuchen konnte kein eindeutiger Lizenzcode mit Schema \"%s\" "
+"generiert werden. Bitte die Schema-Konfiguration pruefen."
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_expiration_type__fixed
+msgid "Fixed Date"
+msgstr "Festes Datum"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_fixed_expiration_date
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_fixed_expiration_date
+msgid "Fixed Expiration Date"
+msgstr "Festes Ablaufdatum"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_follower_ids
+msgid "Followers"
+msgstr "Abonnenten"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/account_move.py:0
+msgid ""
+"Fractional quantities are not allowed for license products. Invoice line "
+"\"%s\" has quantity %s."
+msgstr ""
+"Dezimalmengen sind bei Lizenzprodukten nicht erlaubt. Rechnungszeile \"%s\" "
+"hat die Menge %s."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/sale_order.py:0
+msgid ""
+"Fractional quantities are not allowed for license products. Line \"%s\" has "
+"quantity %s."
+msgstr ""
+"Dezimalmengen sind bei Lizenzprodukten nicht erlaubt. Position \"%s\" hat "
+"die Menge %s."
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "From Invoice"
+msgstr "Aus Rechnung"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "From Sale"
+msgstr "Aus Verkauf"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__generated
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Generated"
+msgstr "Generiert"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__generated_date
+msgid "Generated Date"
+msgstr "Generierungsdatum"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_generation_trigger
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_generation_trigger
+msgid "Generation Trigger"
+msgstr "Generierungsausloser"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__has_message
+msgid "Has Message"
+msgstr "Hat Nachricht"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_account_move__id
+#: model:ir.model.fields,field_description:product_license_management.field_account_move_line__id
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__id
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__id
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__id
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__id
+#: model:ir.model.fields,field_description:product_license_management.field_res_partner__id
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order__id
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__message_has_error
+#: model:ir.model.fields,help:product_license_management.field_license_code__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__source__import
+msgid "Import"
+msgstr "Import"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__note
+msgid "Internal Notes"
+msgstr "Interne Notizen"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Internal notes..."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__invoice_id
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__source__invoice
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Invoice"
+msgstr "Rechnung"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__invoice_line_id
+msgid "Invoice Line"
+msgstr "Rechnungszeile"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__is_license_product
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__is_license_product
+msgid "Is License Product"
+msgstr "Lizenzprodukt"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_account_move_line
+msgid "Journal Item"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__write_uid
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__write_uid
+msgid "Last Updated by"
+msgstr "Zuletzt geaendert von"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__write_date
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__write_date
+msgid "Last Updated on"
+msgstr "Zuletzt geaendert am"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_product_template_form_license
+msgid "License"
+msgstr "Lizenz"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_license_code
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__name
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "License Code"
+msgstr "Lizenzcode"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_license_code_scheme
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_code_scheme_id
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_code_scheme_id
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid "License Code Scheme"
+msgstr "Lizenzcode-Schema"
+
+#. module: product_license_management
+#: model:ir.actions.act_window,name:product_license_management.action_license_code_scheme
+#: model:ir.ui.menu,name:product_license_management.menu_license_code_scheme
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_list
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_search
+msgid "License Code Schemes"
+msgstr "Lizenzcode-Schemata"
+
+#. module: product_license_management
+#: model:ir.actions.act_window,name:product_license_management.action_license_code
+#: model:ir.model.fields,field_description:product_license_management.field_account_bank_statement_line__license_code_ids
+#: model:ir.model.fields,field_description:product_license_management.field_account_move__license_code_ids
+#: model:ir.model.fields,field_description:product_license_management.field_account_move_line__license_code_ids
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_count
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_count
+#: model:ir.model.fields,field_description:product_license_management.field_res_partner__license_code_ids
+#: model:ir.model.fields,field_description:product_license_management.field_res_users__license_code_ids
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order__license_code_ids
+#: model:ir.model.fields,field_description:product_license_management.field_sale_order_line__license_code_ids
+#: model:ir.ui.menu,name:product_license_management.menu_license_code
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_list
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "License Codes"
+msgstr "Lizenzcodes"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_product_template_form_license
+msgid "License Configuration"
+msgstr "Lizenzkonfiguration"
+
+#. module: product_license_management
+#: model:ir.module.category,name:product_license_management.module_category_license_management
+#: model:res.groups.privilege,name:product_license_management.res_groups_privilege_license
+msgid "License Management"
+msgstr "Lizenzverwaltung"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_product_product__license_notes
+#: model:ir.model.fields,field_description:product_license_management.field_product_template__license_notes
+msgid "License Notes"
+msgstr "Lizenzhinweise"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "License code activated."
+msgstr "Lizenzcode aktiviert."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "License code automatically expired (expiration date: %s)."
+msgstr "Lizenzcode automatisch abgelaufen (Ablaufdatum: %s)."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/sale_order.py:0
+msgid "License code cancelled because sale order %s was cancelled."
+msgstr "Lizenzcode storniert, da Verkaufsauftrag %s storniert wurde."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "License code cancelled."
+msgstr "Lizenzcode storniert."
+
+#. module: product_license_management
+#: model:ir.model.constraint,message:product_license_management.constraint_license_code_name_company_uniq
+msgid "License code must be unique per company."
+msgstr "Der Lizenzcode muss pro Unternehmen eindeutig sein."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "License code reset to Generated state."
+msgstr "Lizenzcode wurde auf Generiert zurueckgesetzt."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "License code revoked."
+msgstr "Lizenzcode widerrufen."
+
+#. module: product_license_management
+#: model_terms:ir.actions.act_window,help:product_license_management.action_license_code_scheme
+msgid ""
+"License code schemes define how license codes are generated,\n"
+"                including prefix, format template, and sequence settings."
+msgstr ""
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "License code..."
+msgstr "Lizenzcode..."
+
+#. module: product_license_management
+#: model_terms:ir.actions.act_window,help:product_license_management.action_license_code
+msgid ""
+"License codes are generated automatically when sales orders are confirmed\n"
+"                or invoices are posted, depending on the product configuration."
+msgstr ""
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/product_template.py:0
+msgid "License duration value must be greater than 0 for relative expiration."
+msgstr "Der Laufzeitwert muss groesser als 0 sein bei relativem Ablaufdatum."
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_partner_form_license
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_product_template_form_license
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_sale_order_form_license
+msgid "Licenses"
+msgstr "Lizenzen"
+
+#. module: product_license_management
+#: model:res.groups,name:product_license_management.group_license_manager
+msgid "Manager"
+msgstr "Manager"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__source__manual
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_generation_trigger__manual
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Manual"
+msgstr "Manuell"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_has_error
+msgid "Message Delivery error"
+msgstr "Fehler bei Nachrichtenzustellung"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_ids
+msgid "Messages"
+msgstr "Nachrichten"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_duration_unit__months
+msgid "Months"
+msgstr "Monate"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__name
+msgid "Name"
+msgstr "Name"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "New License Code"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_expiration_type__none
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "No Expiration"
+msgstr "Kein Ablaufdatum"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/account_move.py:0
+#: code:addons/product_license_management/models/sale_order.py:0
+msgid ""
+"No license code scheme configured for product \"%s\". Please set a License "
+"Code Scheme on the product."
+msgstr ""
+"Kein Lizenzcode-Schema fuer Produkt \"%s\" konfiguriert. Bitte ein Schema am"
+" Produkt hinterlegen."
+
+#. module: product_license_management
+#: model_terms:ir.actions.act_window,help:product_license_management.action_license_code
+msgid "No license codes found"
+msgstr "Keine Lizenzcodes gefunden"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_product_template_form_license
+msgid "Notes"
+msgstr "Hinweise"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_product_template_form_license
+msgid "Notes about license terms, usage restrictions, etc."
+msgstr "Hinweise zu Lizenzbedingungen, Nutzungseinschraenkungen usw."
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_generation_trigger__invoice_paid
+msgid "On Invoice Paid"
+msgstr "Bei Rechnungszahlung"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_generation_trigger__invoice_posted
+msgid "On Invoice Posted"
+msgstr "Bei Rechnungsbuchung"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_generation_trigger__sale_order_confirm
+msgid "On Sale Order Confirmation"
+msgstr "Bei Auftragsbestaetigung"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "Only Active, Assigned or Generated license codes can be revoked."
+msgstr ""
+"Nur Lizenzcodes im Status Aktiv, Zugeordnet oder Generiert koennen "
+"widerrufen werden."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "Only Generated or Assigned license codes can be activated."
+msgstr ""
+"Nur Lizenzcodes im Status Generiert oder Zugeordnet koennen aktiviert "
+"werden."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid "Only License Managers can reset license codes."
+msgstr "Nur Lizenz-Manager koennen Lizenzcodes zuruecksetzen."
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Origin"
+msgstr "Herkunft"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__prefix
+msgid "Prefix"
+msgstr "Praefix"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_product_template
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__product_tmpl_id
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Product"
+msgstr "Produkt"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code.py:0
+msgid ""
+"Product \"%s\" is not a license product. Please enable \"Is License "
+"Product\" on the product."
+msgstr ""
+"Produkt \"%s\" ist kein Lizenzprodukt. Bitte Lizenzprodukt am Produkt "
+"aktivieren."
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Product Template"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_product_product
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__product_id
+msgid "Product Variant"
+msgstr "Produktvariante"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__charset
+msgid "Random Charset"
+msgstr "Zeichensatz fuer Zufallssegment"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__random_length
+msgid "Random Segment Length"
+msgstr "Laenge des Zufallssegments"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Reason for revocation..."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_expiration_type__relative
+msgid "Relative Duration"
+msgstr "Relative Laufzeit"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Reset to Generated"
+msgstr "Auf Generiert zuruecksetzen"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__revoked_reason
+msgid "Revocation Reason"
+msgstr "Widerrufsgrund"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_form
+msgid "Revoke"
+msgstr "Widerrufen"
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__state__revoked
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Revoked"
+msgstr "Widerrufen"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__revoked_date
+msgid "Revoked Date"
+msgstr "Widerrufsdatum"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__license_code__source__sale
+msgid "Sale"
+msgstr "Verkauf"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_sale_order
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__sale_order_id
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Sales Order"
+msgstr "Verkaufsauftrag"
+
+#. module: product_license_management
+#: model:ir.model,name:product_license_management.model_sale_order_line
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__sale_order_line_id
+msgid "Sales Order Line"
+msgstr "Verkaufsauftragsposition"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_search
+msgid "Scheme"
+msgstr ""
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid "Scheme Name..."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__separator
+msgid "Separator"
+msgstr "Trennzeichen"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__sequence_id
+msgid "Sequence"
+msgstr "Sequenz"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid "Sequence & Randomness"
+msgstr "Sequenz & Zufall"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__padding
+msgid "Sequence Padding"
+msgstr "Sequenz-Auffuellung"
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid "Settings"
+msgstr "Einstellungen"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__source
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Source"
+msgstr "Quelle"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__state
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_search
+msgid "Status"
+msgstr "Status"
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: product_license_management
+#: model_terms:ir.ui.view,arch_db:product_license_management.view_license_code_scheme_form
+msgid "Template Help"
+msgstr "Vorlagenhilfe"
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/license_code_scheme.py:0
+msgid "The code template cannot be empty."
+msgstr "Die Code-Vorlage darf nicht leer sein."
+
+#. module: product_license_management
+#. odoo-python
+#: code:addons/product_license_management/models/product_template.py:0
+msgid "The fixed expiration date must be in the future."
+msgstr "Das feste Ablaufdatum muss in der Zukunft liegen."
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code_scheme__use_checksum
+msgid "Use Checksum"
+msgstr "Pruefsumme verwenden"
+
+#. module: product_license_management
+#: model:res.groups,name:product_license_management.group_license_user
+msgid "User"
+msgstr "Benutzer"
+
+#. module: product_license_management
+#: model:ir.model.fields,field_description:product_license_management.field_license_code__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields,help:product_license_management.field_license_code__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: product_license_management
+#: model:ir.model.fields.selection,name:product_license_management.selection__product_template__license_duration_unit__years
+msgid "Years"
+msgstr "Jahre"

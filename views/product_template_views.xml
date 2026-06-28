@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Extend Product Template Form View -->
+    <record id="view_product_template_form_license" model="ir.ui.view">
+        <field name="name">product.template.form.license</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+
+            <!-- Smart Button in button_box -->
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_license_codes"
+                        type="object"
+                        class="oe_stat_button"
+                        icon="fa-key"
+                        invisible="not is_license_product">
+                    <field name="license_count" widget="statinfo" string="Licenses"/>
+                </button>
+            </xpath>
+
+            <!-- License toggle field near the type/product type area -->
+            <xpath expr="//field[@name='type']" position="after">
+                <field name="is_license_product" widget="boolean_toggle"/>
+            </xpath>
+
+            <!-- License Tab -->
+            <xpath expr="//notebook" position="inside">
+                <page name="license_page" string="License" invisible="not is_license_product">
+                    <group string="License Configuration">
+                        <group>
+                            <field name="license_code_scheme_id"
+                                   options="{'no_quick_create': True}"/>
+                            <field name="license_generation_trigger"/>
+                            <field name="license_auto_activate"/>
+                        </group>
+                        <group>
+                            <field name="license_expiration_type"/>
+                            <field name="license_duration_value"
+                                   invisible="license_expiration_type != 'relative'"/>
+                            <field name="license_duration_unit"
+                                   invisible="license_expiration_type != 'relative'"/>
+                            <field name="license_fixed_expiration_date"
+                                   invisible="license_expiration_type != 'fixed'"/>
+                        </group>
+                    </group>
+                    <group string="Notes">
+                        <field name="license_notes" nolabel="1" colspan="2" placeholder="Notes about license terms, usage restrictions, etc."/>
+                    </group>
+                </page>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- License Codes under Sales > Products -->
+    <menuitem
+        id="menu_license_code"
+        name="License Codes"
+        parent="sale.product_menu_catalog"
+        action="action_license_code"
+        sequence="20"
+        groups="product_license_management.group_license_user"/>
+
+    <!-- License Code Schemes under Sales > Configuration -->
+    <menuitem
+        id="menu_license_code_scheme"
+        name="License Code Schemes"
+        parent="sale.menu_sale_config"
+        action="action_license_code_scheme"
+        sequence="50"
+        groups="product_license_management.group_license_manager"/>
+</odoo>
