@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Default ir.sequence for license codes -->
+    <record id="seq_license_code_default" model="ir.sequence">
+        <field name="name">License Code Default</field>
+        <field name="code">license.code.default</field>
+        <field name="prefix">LIC</field>
+        <field name="padding">6</field>
+        <field name="number_increment">1</field>
+    </record>
+
+    <!-- Default License Code Scheme -->
+    <record id="license_code_scheme_default" model="license.code.scheme">
+        <field name="name">Default License Scheme</field>
+        <field name="prefix">LIC</field>
+        <field name="separator">-</field>
+        <field name="sequence_id" ref="seq_license_code_default"/>
+        <field name="padding">6</field>
+        <field name="random_length">0</field>
+        <field name="template">{PREFIX}-{YEAR}-{SEQ}</field>
+    </record>
+</odoo>

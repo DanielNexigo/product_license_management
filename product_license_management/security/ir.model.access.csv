@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_license_code_user,license.code user,model_license_code,product_license_management.group_license_user,1,0,0,0
+access_license_code_manager,license.code manager,model_license_code,product_license_management.group_license_manager,1,1,1,1
+access_license_code_scheme_user,license.code.scheme user,model_license_code_scheme,product_license_management.group_license_user,1,0,0,0
+access_license_code_scheme_manager,license.code.scheme manager,model_license_code_scheme,product_license_management.group_license_manager,1,1,1,1
+access_license_code_sale_user,license.code sale user,model_license_code,base.group_user,1,1,1,0
+access_license_code_scheme_sale_user,license.code.scheme sale user,model_license_code_scheme,base.group_user,1,0,0,0
